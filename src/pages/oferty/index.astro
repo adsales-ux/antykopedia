@@ -60,7 +60,7 @@ const kategorie = [...new Set(oferty.map(o => o.data.kategoria))];
     <h2>➕ Dodaj swoje ogłoszenie</h2>
     <p>Wypełnij formularz — opublikujemy je zazwyczaj w 24h (po weryfikacji). <strong>Bezpłatnie, bez prowizji.</strong></p>
 
-    <form action="https://api.web3forms.com/submit" method="POST" enctype="multipart/form-data" class="form-add">
+    <form action="https://api.web3forms.com/submit" method="POST" class="form-add">
       <input type="hidden" name="access_key" value="558d8c9c-8ff8-42e8-825c-d507356e1bf2" />
       <input type="hidden" name="subject" value="Nowe ogłoszenie — Marketplace Antykopedia" />
       <input type="hidden" name="from_name" value="Antykopedia Marketplace" />
@@ -122,9 +122,7 @@ const kategorie = [...new Set(oferty.map(o => o.data.kategoria))];
         <textarea name="opis" required rows="5" placeholder="Materiał, wymiary, proweniencja, stan szczegółowy, dodatkowe informacje..."></textarea>
       </label>
 
-      <label>Zdjęcia (do 5 szt., max 5MB każde)
-        <input type="file" name="zdjecia" accept="image/*" multiple />
-      </label>
+      <p class="form-info">📸 Zdjęcia: po wysłaniu formularza odpiszemy na Twój e-mail — odpowiedz na naszą wiadomość i dołącz do 5 zdjęć. Ogłoszenia ze zdjęciami sprzedają się znacznie lepiej.</p>
 
       <div class="row-2">
         <label>Twój e-mail <span class="req">*</span>
@@ -194,7 +192,6 @@ const kategorie = [...new Set(oferty.map(o => o.data.kategoria))];
   .add-form > p { color: #666; margin-bottom: 20px; }
   .form-add label { display: block; margin: 14px 0 6px; color: #1a2847; font-weight: 600; font-size: 14px; }
   .form-add input[type="text"], .form-add input[type="email"], .form-add input[type="tel"], .form-add input[type="number"], .form-add select, .form-add textarea { width: 100%; padding: 10px 12px; border: 1px solid #c9a961; border-radius: 8px; font-size: 15px; font-family: inherit; }
-  .form-add input[type="file"] { padding: 8px; font-size: 14px; }
   .form-add .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .form-add .req { color: #c9341a; }
   .form-add .chk { display: flex; align-items: start; gap: 10px; font-weight: 400; font-size: 13px; color: #333; margin-top: 20px; }
