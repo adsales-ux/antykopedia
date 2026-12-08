@@ -55,3 +55,5 @@ Jeśli potwierdziłeś, że to srebro:
 4. Wyślij nam zdjęcia (formularz powyżej) — **bezpłatna wycena w 24h**
 
 **Pamiętaj:** srebro antyczne 925 z markowego warsztatu (Fraget, Christofle, Tiffany) jest warte **3-10x więcej** niż samo złomo-srebro.
+
+Masz w domu stare sztućce? Sprawdź, [czy to srebro, czy platery i ile są warte](/blog/srebrne-sztucce-platery-ile-warte-jak-czyscic/).

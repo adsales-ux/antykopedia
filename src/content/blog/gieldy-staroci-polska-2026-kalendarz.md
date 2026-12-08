@@ -138,3 +138,5 @@ Jak pisze Zbigniew Tkaczyk z Krosna, krośnieński pasjonat antyków: *"Urządza
 ---
 
 **Masz informację o giełdzie, której tu nie ma?** Napisz: [kontakt@antykopedia.pl](mailto:kontakt@antykopedia.pl) — dodamy do kalendarza.
+
+Idziesz na giełdę po prezent? Przeczytaj [gdzie kupić antyk na prezent — pomysły według budżetu](/blog/gdzie-kupic-antyk-na-prezent/).

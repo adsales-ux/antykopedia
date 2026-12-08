@@ -126,3 +126,5 @@ Kolekcjoner "chodzący" na giełdy wydaje średnio 150-500 zł za weekend. Pocz�
 
 **Czy warto przyjść z ekspertem?**
 Dla zakupów powyżej 3 000 zł — tak. Ekspert (zwykle 200-500 zł za asystę) sprawdzi autentyczność i wyceni rynkowo. Dla zakupów do 500 zł — nauka na własnych błędach jest tańsza.
+
+Idziesz na giełdę po prezent? Przeczytaj [gdzie kupić antyk na prezent — pomysły według budżetu](/blog/gdzie-kupic-antyk-na-prezent/).

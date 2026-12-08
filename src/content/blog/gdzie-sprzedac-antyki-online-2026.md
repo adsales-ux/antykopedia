@@ -71,3 +71,5 @@ Nie każdy antyk sprzedasz w tym samym miejscu. Komoda biedermeier za 15 000 zł
 - **Ekspertyza dla rzeczy >5 000 zł** zwraca się 5-20x
 
 **Nie wiesz, gdzie wystawić?** Wyślij zdjęcia naszym ekspertom (formularz powyżej) — doradzimy najlepszy kanał bezpłatnie.
+
+Szukasz prezentu, a nie kupca? Zobacz [gdzie kupić antyk na prezent](/blog/gdzie-kupic-antyk-na-prezent/).
