@@ -71,3 +71,5 @@ Patyna to **naturalne ciemnienie** w zagłębieniach (grawerunki, filigran). **K
 - Przechowuj z **anti-tarnish**
 
 **Dla srebra >5000 zł** — przed czyszczeniem skonsultuj z nami (formularz powyżej). Jedna błędna decyzja może kosztować tysiące.
+
+Szykujesz zastawę na Wigilię? Zobacz też: [sztućce Fraget i Norblin — ile są warte i jak je czyścić](/blog/srebrne-sztucce-platery-ile-warte-jak-czyscic/).

@@ -133,3 +133,5 @@ Oryginały zazwyczaj mają:
 4. **Nie sprzedawaj pierwszemu antykwariuszowi** — dawaj OLX / FB najpierw dla porównania cen
 
 **Masz coś z PRL do wyceny?** [Wypełnij formularz](/wycen/) — orientacyjna wycena w 24h, bezpłatnie. Mamy specjalistę od PRL design (Monika Nowak, 12 lat doświadczenia w Desa Unicum, dział XX wiek).
+
+Na czasie przed świętami: [ile są warte stare bombki z PRL](/blog/stare-bombki-choinkowe-ile-sa-warte/) i [serwisy porcelanowe z Ćmielowa i Chodzieży](/blog/porcelana-prl-serwis-na-swieta-ile-warty/).
