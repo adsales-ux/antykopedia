@@ -18,6 +18,10 @@ export interface Props {
 }
 const { title, description, ogImage = '/og-image.png', canonical, articleSchema, breadcrumbs, faqSchema } = Astro.props;
 const fullCanonical = canonical || `https://antykopedia.pl${Astro.url.pathname}`;
+// Obrazek OG może być ścieżką (/og-image.png) albo pełnym adresem (np. zdjęcie oferty)
+const absUrl = (u: string) => (u.startsWith('http') ? u : `https://antykopedia.pl${u}`);
+const ogImageUrl = absUrl(ogImage);
+const ogType = articleSchema?.datePublished ? 'article' : 'website';
 
 // Build schemas conditionally
 const schemas: any[] = [];
@@ -43,7 +47,7 @@ schemas.push({
   '@type': 'Organization',
   name: 'Antykopedia.pl',
   url: 'https://antykopedia.pl/',
-  logo: 'https://antykopedia.pl/favicon.svg',
+  logo: 'https://antykopedia.pl/logo.png',
   description: 'Portal o antykach prowadzony przez AdSales sp. z o.o.',
   foundingDate: '2026',
   parentOrganization: {
@@ -71,10 +75,10 @@ if (articleSchema?.datePublished) {
       name: 'Antykopedia.pl',
       logo: {
         '@type': 'ImageObject',
-        url: 'https://antykopedia.pl/favicon.svg'
+        url: 'https://antykopedia.pl/logo.png'
       }
     },
-    image: articleSchema.image ? `https://antykopedia.pl${articleSchema.image}` : `https://antykopedia.pl${ogImage}`,
+    image: articleSchema.image ? absUrl(articleSchema.image) : ogImageUrl,
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': fullCanonical
@@ -124,19 +128,19 @@ if (faqSchema && faqSchema.length > 0) {
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <!-- OpenGraph -->
-  <meta property="og:type" content="website" />
+  <meta property="og:type" content={ogType} />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   <meta property="og:url" content={fullCanonical} />
   <meta property="og:site_name" content="Antykopedia.pl" />
   <meta property="og:locale" content="pl_PL" />
-  <meta property="og:image" content={`https://antykopedia.pl${ogImage}`} />
+  <meta property="og:image" content={ogImageUrl} />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
-  <meta name="twitter:image" content={`https://antykopedia.pl${ogImage}`} />
+  <meta name="twitter:image" content={ogImageUrl} />
 
   <!-- Schema.org JSON-LD -->
   {schemas.map(s => (
@@ -159,6 +163,17 @@ if (faqSchema && faqSchema.length > 0) {
       analytics_storage: 'denied',
       wait_for_update: 500
     });
+    // Przywróć wcześniej zapisaną zgodę z banera cookies
+    try {
+      if (localStorage.getItem('cookie-consent') === 'granted') {
+        gtag('consent', 'update', {
+          ad_storage: 'granted',
+          ad_user_data: 'granted',
+          ad_personalization: 'granted',
+          analytics_storage: 'granted'
+        });
+      }
+    } catch (e) {}
   </script>
 
   <!-- Google Analytics 4 (G-9W4B691XN7 — antykopedia.pl) -->
@@ -299,6 +314,25 @@ if (faqSchema && faqSchema.length > 0) {
     }
     footer a { color: var(--gold); }
 
+    .cookie-banner {
+      position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 1000;
+      max-width: 760px; margin: 0 auto;
+      background: var(--navy); color: var(--cream);
+      border: 2px solid var(--gold); border-radius: 12px;
+      padding: 18px 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+      display: flex; gap: 16px; align-items: center; flex-wrap: wrap;
+      font-size: 14px;
+    }
+    .cookie-banner[hidden] { display: none; }
+    .cookie-banner p { flex: 1 1 320px; }
+    .cookie-banner a { color: var(--gold); text-decoration: underline; }
+    .cookie-buttons { display: flex; gap: 10px; }
+    .cookie-btn {
+      background: var(--gold); color: var(--navy); border: none; border-radius: 8px;
+      padding: 10px 18px; font-weight: 700; font-size: 14px; cursor: pointer; font-family: inherit;
+    }
+    .cookie-btn-secondary { background: transparent; color: var(--cream); border: 1px solid var(--gold); }
+
     @media (max-width: 768px) {
       h1 { font-size: 28px; }
       h2 { font-size: 22px; }
@@ -342,8 +376,40 @@ if (faqSchema && faqSchema.length > 0) {
     <p style="margin-top:8px;">
       <a href="/polityka-prywatnosci/">Polityka prywatności</a> ·
       <a href="/regulamin/">Regulamin</a> ·
-      <a href="/kontakt/">Kontakt</a>
+      <a href="/kontakt/">Kontakt</a> ·
+      <a href="#" id="cookie-settings">Ustawienia cookies</a>
     </p>
   </footer>
+
+  <!-- Baner zgody na cookies (Google Consent Mode v2) -->
+  <div id="cookie-banner" class="cookie-banner" role="dialog" aria-live="polite" aria-label="Zgoda na pliki cookies" hidden>
+    <p>Używamy plików cookies do statystyk (Google Analytics) i reklam (Google AdSense). Możesz się zgodzić albo odrzucić — serwis działa w obu przypadkach. Szczegóły w <a href="/polityka-prywatnosci/">polityce prywatności</a>.</p>
+    <div class="cookie-buttons">
+      <button type="button" id="cookie-reject" class="cookie-btn cookie-btn-secondary">Odrzucam</button>
+      <button type="button" id="cookie-accept" class="cookie-btn">Akceptuję</button>
+    </div>
+  </div>
+  <script is:inline>
+    (function () {
+      var banner = document.getElementById('cookie-banner');
+      if (!banner) return;
+      var KEY = 'cookie-consent';
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (e) {}
+      if (!saved) banner.hidden = false;
+      function choose(value) {
+        try { localStorage.setItem(KEY, value); } catch (e) {}
+        var v = value === 'granted' ? 'granted' : 'denied';
+        if (typeof gtag === 'function') {
+          gtag('consent', 'update', { ad_storage: v, ad_user_data: v, ad_personalization: v, analytics_storage: v });
+        }
+        banner.hidden = true;
+      }
+      document.getElementById('cookie-accept').addEventListener('click', function () { choose('granted'); });
+      document.getElementById('cookie-reject').addEventListener('click', function () { choose('denied'); });
+      var settings = document.getElementById('cookie-settings');
+      if (settings) settings.addEventListener('click', function (e) { e.preventDefault(); banner.hidden = false; });
+    })();
+  </script>
 </body>
 </html>

@@ -1,6 +1,8 @@
 ---
 // LeadForm — "Wyceń swój antyk" (bezpłatnie)
 // Backend: Web3Forms (free, 250 submits/mc)
+// UWAGA: załączniki plików to funkcja PRO Web3Forms — na darmowym planie NIE dodawaj pola type="file",
+// bo zgłoszenia ze zdjęciami nie docierają. Zdjęcia klient wysyła w odpowiedzi na nasz e-mail.
 // 1. Zarejestruj się: https://web3forms.com → Create Access Key
 // 2. Wklej key w zmienną WEB3FORMS_KEY (najlepiej env variable)
 // 3. Email target: kontakt@antykopedia.pl
@@ -30,7 +32,7 @@ const kategorie = [
       <p class="lead-sub">Dostaniesz orientacyjną wycenę w <strong>24h</strong>. Zero zobowiązań.</p>
     </div>
 
-    <form action="https://api.web3forms.com/submit" method="POST" class="lead-form" enctype="multipart/form-data">
+    <form action="https://api.web3forms.com/submit" method="POST" class="lead-form">
       <!-- ZASTĄP tym kluczem swoim z web3forms.com (free) -->
       <input type="hidden" name="access_key" value="558d8c9c-8ff8-42e8-825c-d507356e1bf2" />
       <input type="hidden" name="subject" value="Nowe zapytanie o wycenę antyku — Antykopedia.pl" />
@@ -53,11 +55,7 @@ const kategorie = [
           placeholder="Np. komoda biedermeier, drewno orzechowe, 3 szuflady, wymiary 120x80x50 cm, dobry stan, dziedziczona po babci..."></textarea>
       </div>
 
-      <div class="form-row">
-        <label for="zdjecia">Zdjęcia (opcjonalnie, max 5 plików po 5MB)</label>
-        <input type="file" name="attachment" id="zdjecia" accept="image/*" multiple />
-        <small class="hint">📸 Zdjęcia znacznie pomagają w wycenie (np. widok ogólny + zbliżenia na stemple, sygnatury, uszkodzenia)</small>
-      </div>
+      <p class="hint">📸 Zdjęcia bardzo pomagają w wycenie. Po wysłaniu formularza odpiszemy na Twój e-mail — wystarczy odpowiedzieć na naszą wiadomość i dołączyć zdjęcia (widok ogólny + zbliżenia na stemple, sygnatury, uszkodzenia).</p>
 
       <div class="form-row-grid">
         <div class="form-row">
@@ -154,7 +152,6 @@ const kategorie = [
   .lead-form input[type="text"],
   .lead-form input[type="email"],
   .lead-form input[type="tel"],
-  .lead-form input[type="file"],
   .lead-form select,
   .lead-form textarea {
     width: 100%;
