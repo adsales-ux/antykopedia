@@ -1,5 +1,5 @@
 ---
-title: "Monety II RP 2026 — cennik od 50 zł do 150 tys. [ranking]"
+title: "Ile są warte monety II RP? Cennik 2026 od 50 zł do 150 tys. zł"
 description: "💰 Cennik monet II RP 2026: 5 zł Jadwiga 400-4500 zł, 20 zł Chrobry 8-150 tys. Pełna tabela cen wg stanu VF/XF/UNC + gdzie bezpiecznie sprzedać."
 pubDate: 2026-10-13
 kategoria: "numizmatyka"
@@ -89,3 +89,5 @@ Srebrne 2 zł i 5 zł **nie są magnetyczne**. Jeśli przyciąga magnes = FAŁSZ
 **NIE CZYŚĆ** monet przed sprzedażą — każde czyszczenie obniża wartość o **30-70%**.
 
 Masz zestaw monet II RP i chcesz wycenić? Wyślij zdjęcia (formularz powyżej) — bezpłatna wycena w 24h.
+
+**Czytaj też:** [cennik monet polskich w kategorii numizmatyka](/kategorie/numizmatyka/), [giełdy numizmatyczne w Polsce 2026–2027](/blog/gieldy-numizmatyczne-polska-2026-2027/) i [gdzie sprzedać antyki online — ranking platform](/blog/gdzie-sprzedac-antyki-online-2026/).

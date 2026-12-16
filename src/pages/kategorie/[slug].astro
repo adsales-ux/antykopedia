@@ -3,6 +3,7 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import LeadForm from '../../components/LeadForm.astro';
 import InlineCta from '../../components/InlineCta.astro';
 import { getCollection, render } from 'astro:content';
+import { extractFaq } from '../../lib/faq';
 import { kategorie as kategorieData } from '../../data/kategorie.js';
 
 export async function getStaticPaths() {
@@ -26,6 +27,7 @@ const articleSchema = {
   dateModified: data.updatedDate ? new Date(data.updatedDate).toISOString() : (data.pubDate ? new Date(data.pubDate).toISOString() : '2026-10-27T00:00:00.000Z'),
   author: data.autorNazwa || 'Redakcja Antykopedia.pl'
 };
+const faqSchema = extractFaq(kategoria.body);
 const breadcrumbs = [
   { name: 'Home', url: '/' },
   { name: 'Kategorie', url: '/kategorie/' },
@@ -37,6 +39,7 @@ const breadcrumbs = [
   description={data.description}
   articleSchema={articleSchema}
   breadcrumbs={breadcrumbs}
+  faqSchema={faqSchema}
 >
   <nav class="breadcrumbs">
     <a href="/">Home</a> › <a href="/kategorie/">Kategorie</a> › {katMeta.nazwa || data.title}

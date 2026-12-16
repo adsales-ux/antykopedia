@@ -1,6 +1,6 @@
 ---
-title: "Giełdy staroci w Polsce 2026 — gdzie i kiedy. Pełny kalendarz"
-description: "Giełdy staroci 2026: Kazimierz nad Wisłą (co weekend), Koło (3. niedziela), Warszawa Koło (co niedzielę), Kraków Plac Nowy. Terminarz, godziny, co znajdziesz."
+title: "Giełdy i targi staroci w Polsce 2026 — kalendarz terminów [TOP 10]"
+description: "Kalendarium giełd i targów staroci 2026: Warszawa, Kraków, Poznań, Wrocław, Kazimierz nad Wisłą, Koło. Dni, godziny, adresy i co kupić. Sprawdź, zanim pojedziesz."
 pubDate: 2026-10-19
 kategoria: "giełdy"
 ---
@@ -134,6 +134,26 @@ Giełda to nie tylko kupowanie. **To miejsce, gdzie poznaje się ludzi.** Pasjon
 Jak pisze Zbigniew Tkaczyk z Krosna, krośnieński pasjonat antyków: *"Urządzamy tutaj czasem narady, rozmawiamy o ostatnich nabytkach. Jest wiele zakręconych ludzi, którzy robią nieprawdopodobne rzeczy."*
 
 **I właśnie dla takich ludzi powstaje Antykopedia.** Łączymy świat kolekcjonerów, pasjonatów i spadkobierców. Jeśli chciałbyś poznać podobnych pasjonatów w swojej okolicy — **napisz do nas**, pomożemy znaleźć kontakt.
+
+## FAQ — giełdy staroci 2026
+
+**Gdzie znajdę kalendarium giełd staroci na 2026 rok?**
+W tym artykule: powyżej masz terminy 10 największych giełd staroci w Polsce oraz giełd specjalistycznych. Terminy na kolejny rok zebraliśmy w [kalendarzu giełd staroci 2027](/blog/gieldy-staroci-2027-kalendarz-polska/).
+
+**Kiedy jest giełda staroci w Poznaniu?**
+Na Rynku Łazarskim w każdą sobotę, w godzinach 6:00–13:00. To jedna z najtańszych giełd w zachodniej Polsce.
+
+**Kiedy jest giełda staroci we Wrocławiu?**
+W Hali Targowej przy ul. Piaskowej w 1. niedzielę miesiąca (sezonowo także w 3.), w godzinach 7:00–14:00.
+
+**Gdzie jest giełda staroci w Warszawie?**
+Na Bazarze Koło przy ul. Obozowej 99, w każdą niedzielę w godzinach 7:00–14:00. Więcej terminów w [kalendarzu giełd staroci w Warszawie](/blog/gieldy-staroci-warszawa-2026-kalendarz/).
+
+**O której najlepiej przyjść na giełdę staroci?**
+Między 7:00 a 10:00 jest pełna oferta i najwięcej sprzedawców. Najlepsze okazje są przed świtem, a po 10:00 ceny spadają, ale najciekawsze rzeczy często są już sprzedane.
+
+**Czy na giełdzie staroci można płacić kartą?**
+Rzadko. Zabierz gotówkę, lupkę 10x i metrówkę, a do zawijania kruchych rzeczy papier gazetowy.
 
 ---
 

@@ -1,6 +1,6 @@
 ---
-title: "Gdzie sprzedać antyki online 2026 — ranking 7 platform"
-description: "Gdzie sprzedać antyki w Polsce 2026? Desa, Agra-Art, Catawiki, Allegro, OLX, Facebook. Prowizje, timeframe, dla kogo każda platforma."
+title: "Gdzie sprzedać antyki online? Ranking 7 platform i prowizje 2026"
+description: "Gdzie sprzedać antyki w 2026? Porównujemy Desę, Agra-Art, Catawiki, Allegro, OLX i Facebooka: prowizje, czas sprzedaży i dla kogo jest każda platforma."
 pubDate: 2026-10-15
 kategoria: "sprzedaż"
 ---

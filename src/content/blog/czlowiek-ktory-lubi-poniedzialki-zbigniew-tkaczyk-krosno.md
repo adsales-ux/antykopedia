@@ -68,3 +68,5 @@ Jeśli znajdziesz się kiedyś w okolicach Krosna — **Antyki, Starocie** przy 
 **Źródło:** Małgorzata Habrat, *Człowiek, który lubi poniedziałki. Niezwykłe historie miłośnika antyków*, [Krosno24.pl](https://krosno24.pl/informacje/czlowiek-ktory-lubi-poniedzialki-niezwykle-historie-milosnika-antykow-i9155), 20 kwietnia 2019. Cytaty i zdjęcie za zgodą prawa cytatu (art. 29 ustawy o prawie autorskim) z atrybucją autorki i źródła.
 
 **Znasz podobnego pasjonata w Twojej okolicy?** Napisz do nas na [kontakt@antykopedia.pl](mailto:kontakt@antykopedia.pl) — chętnie opublikujemy kolejne portrety polskich miłośników staroci.
+
+**Czytaj też:** [giełdy staroci w Polsce 2026 — pełny kalendarz](/blog/gieldy-staroci-polska-2026-kalendarz/) (z Kazimierzem nad Wisłą, gdzie zaczęła się pasja pana Zbigniewa) oraz [jak rozpoznać antyczny mebel od stylowego](/blog/jak-rozpoznac-antyk-mebla-od-stylowego/).
