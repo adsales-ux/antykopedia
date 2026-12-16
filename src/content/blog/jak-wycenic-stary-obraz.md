@@ -59,3 +59,5 @@ Sprawdź ceny podobnych obrazów na:
 - Obraz z proweniencją muzealną → **analiza fizykochemiczna (2500-8000 zł)**
 
 **Nasza wycena online bezpłatna** — wypełnij formularz powyżej. W 24h otrzymasz orientacyjną wycenę + rekomendację najlepszego kanału sprzedaży.
+
+**Czytaj też:** [obrazy antyczne — cennik 2026](/kategorie/obrazy-antyczne/), [gdzie sprzedać antyki online — ranking 7 platform](/blog/gdzie-sprzedac-antyki-online-2026/) i [jak sprzedać antyki po babci krok po kroku](/blog/jak-sprzedac-antyki-po-babci-spadek-krok-po-kroku/).

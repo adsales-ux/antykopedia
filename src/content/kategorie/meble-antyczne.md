@@ -1,5 +1,5 @@
 ---
-title: "Meble antyczne 2026 — cennik 400 zł-15 tys. [katalog + wycena]"
+title: "Meble antyczne — ceny 2026 [cennik]: biedermeier, art deco, wycena"
 description: "🪑 Cennik mebli antycznych 2026: biedermeier 2,5-15k, art deco 3-12k, Chippendale 400-2,5k zł. Katalog stylów + jak rozpoznać oryginał + gdzie bezpłatnie wycenić."
 pubDate: 2026-10-18
 icon: "🪑"

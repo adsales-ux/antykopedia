@@ -60,3 +60,5 @@ Spójrz pod spód mebla / do wnętrza:
 Przed zapłaceniem za "antyk" sprawdź **minimum 5 z 7 punktów**. Jeśli odpada 3+ = to **mebel stylowy**, cena nie powinna przekraczać **30-50% ceny antyku**.
 
 Jeśli nadal masz wątpliwości, **wyślij zdjęcia do nas** (formularz powyżej) — wycenimy w 24h bezpłatnie.
+
+**Czytaj też:** [meble antyczne — cennik i style](/kategorie/meble-antyczne/), [antyki PRL i mid-century — co jest warte dziś](/blog/antyki-prl-mid-century-co-warte-dzis/) oraz [gdzie sprzedać antyki online](/blog/gdzie-sprzedac-antyki-online-2026/).
