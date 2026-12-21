@@ -5,6 +5,8 @@ pubDate: 2026-10-19
 kategoria: "giełdy"
 ---
 
+> 📅 **Szukasz terminów na 2027 rok?** Mamy już [kalendarz giełd staroci 2027](/blog/gieldy-staroci-2027-kalendarz-polska/) z ogłoszonymi terminami w całej Polsce. Poniżej zostawiamy przegląd sezonu 2026.
+
 Giełdy staroci to miejsca, gdzie każdy antykwariusz, kolekcjoner i hobbysta spędza co najmniej jedną niedzielę w miesiącu. **Tu kupuje się taniej niż w sklepach, poznaje ludzi i uczy się rzemiosła.** Przedstawiamy pełen kalendarz najważniejszych giełd w Polsce w 2026 roku.
 
 ## TOP 10 giełd staroci w Polsce

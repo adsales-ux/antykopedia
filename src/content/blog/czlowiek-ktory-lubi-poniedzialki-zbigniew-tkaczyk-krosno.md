@@ -69,4 +69,4 @@ Jeśli znajdziesz się kiedyś w okolicach Krosna — **Antyki, Starocie** przy 
 
 **Znasz podobnego pasjonata w Twojej okolicy?** Napisz do nas na [kontakt@antykopedia.pl](mailto:kontakt@antykopedia.pl) — chętnie opublikujemy kolejne portrety polskich miłośników staroci.
 
-**Czytaj też:** [giełdy staroci w Polsce 2026 — pełny kalendarz](/blog/gieldy-staroci-polska-2026-kalendarz/) (z Kazimierzem nad Wisłą, gdzie zaczęła się pasja pana Zbigniewa) oraz [jak rozpoznać antyczny mebel od stylowego](/blog/jak-rozpoznac-antyk-mebla-od-stylowego/).
+**Czytaj też:** [giełdy staroci w Polsce 2027 — pełny kalendarz](/blog/gieldy-staroci-2027-kalendarz-polska/) (z Kazimierzem nad Wisłą, gdzie zaczęła się pasja pana Zbigniewa) oraz [jak rozpoznać antyczny mebel od stylowego](/blog/jak-rozpoznac-antyk-mebla-od-stylowego/).

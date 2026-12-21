@@ -152,7 +152,7 @@ Tu znalazło się **50% najdroższych monet** sprzedanych na polskim rynku kolek
 
 - [Ile warte są monety II RP](/blog/ile-warte-sa-monety-ii-rp/) — szczegółowy cennik
 - [Kategoria: numizmatyka](/kategorie/numizmatyka/) — katalog monet
-- [Giełdy staroci Polska 2026](/blog/gieldy-staroci-polska-2026-kalendarz/) — ogólne giełdy
+- [Giełdy staroci Polska 2027](/blog/gieldy-staroci-2027-kalendarz-polska/) — ogólne giełdy
 - [Giełdy staroci Warszawa](/blog/gieldy-staroci-warszawa-2026-kalendarz/) — stolica
 
 ## Najczęstsze pytania

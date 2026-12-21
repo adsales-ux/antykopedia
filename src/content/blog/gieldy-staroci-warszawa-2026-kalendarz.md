@@ -93,7 +93,7 @@ Niewielka sekcja antyków przy większym targu śniadaniowym. **Dobra okazja na 
 - **"Antyki" bez proweniencji** — Bazar Koło ma 20-30% replik udawanych na antyki
 - **Biżuteria bez probierza** — zawsze żądaj identyfikacji próby
 - **Obrazy olejne bez sygnatury** — często kopie XX-wieczne sprzedawane jako XIX-wieczne
-- **Monety** — dla numizmatyki jedź do [Koła koło Poznania](/blog/gieldy-staroci-polska-2026-kalendarz/), warszawskie giełdy nie są dla tego najlepsze
+- **Monety** — dla numizmatyki jedź do [Koła koło Poznania](/blog/gieldy-staroci-2027-kalendarz-polska/), warszawskie giełdy nie są dla tego najlepsze
 
 ## Jak negocjować ceny
 
@@ -111,7 +111,7 @@ Niewielka sekcja antyków przy większym targu śniadaniowym. **Dobra okazja na 
 
 ## Powiązane artykuły
 
-- [Pełny kalendarz giełd staroci w Polsce 2026](/blog/gieldy-staroci-polska-2026-kalendarz/) — wszystkie regiony
+- [Pełny kalendarz giełd staroci w Polsce 2027](/blog/gieldy-staroci-2027-kalendarz-polska/) — wszystkie regiony
 - [Jak sprzedać antyki online 2026](/blog/gdzie-sprzedac-antyki-online-2026/) — Allegro, OLX, OneBid, własny sklep
 - [Jak sprawdzić próbę srebra](/blog/jak-sprawdzic-probe-srebra/) — przed zakupem na giełdzie
 - [Kategoria: zegary antyczne](/kategorie/zegary-antyczne/) — co szukać na warszawskich giełdach

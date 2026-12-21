@@ -1,15 +1,25 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import LeadForm from '../components/LeadForm.astro';
+
+const faq = [
+  { q: 'Czy wycena antyków online jest naprawdę darmowa?', a: 'Tak. Wycena przez formularz jest bezpłatna i bez zobowiązań. Nie pobieramy prowizji i nie musisz niczego sprzedawać.' },
+  { q: 'Jak szybko dostanę wycenę?', a: 'Zwykle w ciągu 24 godzin od otrzymania opisu i zdjęć. Przy rzadkich przedmiotach, które wymagają sprawdzenia w katalogach i wynikach aukcji, może to potrwać do 72 godzin.' },
+  { q: 'Czym wycena online różni się od wyceny rzeczoznawcy?', a: 'Wycena online jest orientacyjna: opiera się na zdjęciach, opisie i cenach z aukcji. Rzeczoznawca ogląda przedmiot na miejscu i może wystawić pisemną opinię, np. do spadku, ubezpieczenia lub sądu. Jeśli taka opinia będzie potrzebna, powiemy Ci o tym.' },
+  { q: 'Jakie zdjęcia przesłać do wyceny?', a: 'Całość z przodu i z tyłu, spód lub odwrocie, wszystkie sygnatury, punce i podpisy z bliska oraz uszkodzenia. Najlepiej w dziennym świetle, bez lampy błyskowej.' },
+  { q: 'Czy mogę wycenić cały spadek albo kolekcję?', a: 'Tak. Opisz w formularzu, co jest w zbiorze, a zdjęcia poszczególnych przedmiotów prześlesz w odpowiedzi na nasz e-mail.' }
+];
 ---
 <BaseLayout
-  title="Wyceń antyk bezpłatnie — Antykopedia.pl"
-  description="Bezpłatna wycena antyków online w 24h. Meble, zegary, obrazy, srebra, numizmatyka. Prześlij zdjęcia + opis — otrzymasz wycenę + rekomendację sprzedaży."
+  title="Wycena antyków online za darmo w 24h — Antykopedia.pl"
+  description="Bezpłatna wycena antyków online w 24h: meble, zegary, obrazy, srebra, monety, porcelana. Opisz przedmiot, a otrzymasz wycenę i podpowiedź, gdzie sprzedać."
+  faqSchema={faq}
+  breadcrumbs={[{ name: 'Home', url: '/' }, { name: 'Wycena antyków online', url: '/wycen/' }]}
 >
-  <nav class="breadcrumbs"><a href="/">Home</a> › Wyceń antyk</nav>
+  <nav class="breadcrumbs"><a href="/">Home</a> › Wycena antyków online</nav>
 
   <section class="hero">
-    <h1>🗝️ Wyceń swój antyk bezpłatnie</h1>
+    <h1>🗝️ Wycena antyków online — bezpłatnie w 24h</h1>
     <p class="lead">
       Masz mebel po babci? Obraz z aukcji? Srebra z kolekcji? Prześlij zdjęcia i opis —
       nasi eksperci wycenią go <strong>w 24 godziny</strong>, bezpłatnie i bez zobowiązań.
@@ -45,6 +55,46 @@ import LeadForm from '../components/LeadForm.astro';
       <li><strong>Decydujesz sam</strong> — kiedy, jak i gdzie sprzedać. Bez prowizji.</li>
     </ol>
   </section>
+
+  <section class="trust">
+    <h2>Co wyceniamy online</h2>
+    <p>Najczęściej dostajemy pytania o przedmioty z poniższych kategorii. Przy każdej znajdziesz orientacyjny cennik, który pomoże Ci ocenić, czy warto zlecać wycenę:</p>
+    <ul>
+      <li><a href="/kategorie/meble-antyczne/">Meble antyczne</a>: biedermeier, secesja, art deco, meble gięte Thonet, meble PRL</li>
+      <li><a href="/kategorie/zegary-antyczne/">Zegary</a>: szafowe, kominkowe, ścienne i kieszonkowe</li>
+      <li><a href="/kategorie/obrazy-antyczne/">Obrazy</a>: olej, akwarela, grafika, szczególnie sygnowane</li>
+      <li><a href="/kategorie/srebra-antyczne/">Srebra i platery</a>: sztućce, cukiernice, patery (Fraget, Norblin, Hefra)</li>
+      <li><a href="/kategorie/numizmatyka/">Monety</a>: II RP, PRL, dukaty, talary</li>
+      <li>Porcelana i szkło, ozdoby choinkowe, biżuteria i drobne kolekcje</li>
+    </ul>
+  </section>
+
+  <section class="trust">
+    <h2>Jak przygotować przedmiot do wyceny</h2>
+    <p>Dokładność wyceny online zależy głównie od zdjęć i opisu. Zanim wypełnisz formularz:</p>
+    <ol>
+      <li><strong>Zrób zdjęcia w dziennym świetle</strong>: całość z przodu, z tyłu i z boku, bez lampy błyskowej.</li>
+      <li><strong>Sfotografuj z bliska znaki</strong>: sygnatury, podpisy, punce na srebrze, pieczątki na spodzie porcelany, etykiety na odwrociu obrazu.</li>
+      <li><strong>Pokaż uszkodzenia</strong>: pęknięcia, ubytki, przetarcia. Ukryte wady i tak wyjdą przy sprzedaży.</li>
+      <li><strong>Podaj wymiary i pochodzenie</strong>: skąd przedmiot jest w rodzinie, czy był naprawiany, czy masz rachunki lub dokumenty.</li>
+      <li><strong>Nie czyść przed wyceną</strong>. Patyna często podnosi wartość, a agresywne czyszczenie może ją obniżyć (zobacz, <a href="/blog/jak-czyscic-srebra-antyczne/">jak bezpiecznie czyścić srebro</a>).</li>
+    </ol>
+  </section>
+
+  <section class="trust">
+    <h2>Wycena online czy rzeczoznawca?</h2>
+    <p>Bezpłatna wycena antyków online wystarczy, gdy chcesz wiedzieć, ile mniej więcej jest wart przedmiot i gdzie go sprzedać. Opinia rzeczoznawcy jest potrzebna, gdy wartość ma znaczenie prawne lub podatkowe, np. przy dziale spadku czy ubezpieczeniu. Więcej o tym piszemy w poradnikach <a href="/blog/jak-sprzedac-antyki-po-babci-spadek-krok-po-kroku/">jak sprzedać antyki po babci</a> i <a href="/blog/spadek-z-antykami-podatek-wycena-sprzedaz-2026/">spadek z antykami a podatek</a>. Jeśli wiesz już, ile jest wart Twój przedmiot, sprawdź <a href="/blog/gdzie-sprzedac-antyki-online-2026/">gdzie sprzedać antyki online</a>.</p>
+  </section>
+
+  <section class="trust">
+    <h2>Najczęstsze pytania o wycenę</h2>
+    {faq.map((f) => (
+      <>
+        <h3>{f.q}</h3>
+        <p>{f.a}</p>
+      </>
+    ))}
+  </section>
 </BaseLayout>
 
 <style>
@@ -58,7 +108,9 @@ import LeadForm from '../components/LeadForm.astro';
   .feat p { color: #666; font-size: 14px; }
   .trust { background: white; padding: 32px; border-radius: 12px; border: 1px solid #e5dcc6; margin-top: 32px; }
   .trust h2 { color: #1a2847; border-bottom: 2px solid #c9a961; padding-bottom: 8px; }
-  .trust ol { padding-left: 24px; line-height: 1.8; }
+  .trust ol, .trust ul { padding-left: 24px; line-height: 1.8; }
+  .trust h3 { font-size: 18px; margin: 20px 0 6px; }
+  .trust p { line-height: 1.7; }
   .trust strong { color: #1a2847; }
   @media (max-width: 640px) { .hero { padding: 24px; } .hero h1 { font-size: 26px; } .hero .lead { font-size: 15px; } }
 </style>
