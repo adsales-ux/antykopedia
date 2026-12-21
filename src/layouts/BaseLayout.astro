@@ -15,8 +15,9 @@ export interface Props {
   };
   breadcrumbs?: Array<{ name: string; url: string }>;
   faqSchema?: Array<{ q: string; a: string }>;
+  noindex?: boolean;
 }
-const { title, description, ogImage = '/og-image.png', canonical, articleSchema, breadcrumbs, faqSchema } = Astro.props;
+const { title, description, ogImage = '/og-image.png', canonical, articleSchema, breadcrumbs, faqSchema, noindex = false } = Astro.props;
 const fullCanonical = canonical || `https://antykopedia.pl${Astro.url.pathname}`;
 // Obrazek OG może być ścieżką (/og-image.png) albo pełnym adresem (np. zdjęcie oferty)
 const absUrl = (u: string) => (u.startsWith('http') ? u : `https://antykopedia.pl${u}`);
@@ -125,6 +126,7 @@ if (faqSchema && faqSchema.length > 0) {
   <title>{title}</title>
   <meta name="description" content={description} />
   <link rel="canonical" href={fullCanonical} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 
   <!-- OpenGraph -->
@@ -153,7 +155,8 @@ if (faqSchema && faqSchema.length > 0) {
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <!-- Google Consent Mode V2 (denied by default — RODO/EOG compliance) -->
-  <script>
+  <!-- is:inline: bez tego Astro zamienia skrypt w moduł i gtag nie jest globalny -->
+  <script is:inline>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('consent', 'default', {
@@ -178,7 +181,7 @@ if (faqSchema && faqSchema.length > 0) {
 
   <!-- Google Analytics 4 (G-9W4B691XN7 — antykopedia.pl) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-9W4B691XN7"></script>
-  <script>
+  <script is:inline>
     gtag('js', new Date());
     gtag('config', 'G-9W4B691XN7', { anonymize_ip: true });
   </script>

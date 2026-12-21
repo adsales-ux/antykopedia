@@ -14,7 +14,7 @@ Najtańsze miejsce i najwięcej frajdy z szukania. W grudniu wystawcy przywożą
 
 - **Plusy:** niskie ceny, można negocjować, wszystko obejrzysz z bliska.
 - **Minusy:** brak gwarancji autentyczności, płatność zwykle gotówką, giełdy bywają odwołane przy złej pogodzie.
-- **Gdzie:** terminy i adresy znajdziesz w naszych kalendarzach — [giełdy staroci w Polsce](/blog/gieldy-staroci-polska-2026-kalendarz/) i [giełdy staroci w Warszawie](/blog/gieldy-staroci-warszawa-2026-kalendarz/). Przed wyjazdem sprawdź termin u organizatora, bo w okresie świątecznym zdarzają się zmiany.
+- **Gdzie:** terminy i adresy znajdziesz w naszych kalendarzach — [giełdy staroci w Polsce 2027](/blog/gieldy-staroci-2027-kalendarz-polska/) i [giełdy staroci w Warszawie](/blog/gieldy-staroci-warszawa-2026-kalendarz/). Przed wyjazdem sprawdź termin u organizatora, bo w okresie świątecznym zdarzają się zmiany.
 
 ### 2. Antykwariaty stacjonarne
 - **Plusy:** sprzedawca zna towar, opisze pochodzenie, często wystawi rachunek; można poprosić o zapakowanie na prezent.

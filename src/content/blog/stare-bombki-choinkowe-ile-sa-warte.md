@@ -55,7 +55,7 @@ Pojedyncze, wyjątkowo rzadkie egzemplarze w idealnym stanie sprzedawano na aukc
 1. **Posegreguj.** Odłóż figurki, bombki z postaciami i wszystko, co ręcznie malowane. Zwykłe kule sprzedaje się zbiorczo.
 2. **Zrób zdjęcia na neutralnym tle**, z bliska — wzór, zawieszka, ewentualne napisy, pudełko.
 3. **Wystaw przed świętami.** Popyt rośnie od połowy listopada do Wigilii; w styczniu ceny wyraźnie spadają.
-4. **Gdzie:** Allegro i Allegro Lokalnie, OLX, grupy kolekcjonerskie na Facebooku, [giełdy staroci](/blog/gieldy-staroci-polska-2026-kalendarz/) — albo bezpłatnie w [Marketplace Antykopedii](/oferty/).
+4. **Gdzie:** Allegro i Allegro Lokalnie, OLX, grupy kolekcjonerskie na Facebooku, [giełdy staroci](/blog/gieldy-staroci-2027-kalendarz-polska/) — albo bezpłatnie w [Marketplace Antykopedii](/oferty/).
 5. **Pakowanie.** Każda bombka osobno w papier lub folię bąbelkową, karton z wypełnieniem — szkło jest bardzo kruche.
 
 Nie wiesz, czy Twoje ozdoby są coś warte? **[Wyślij opis do bezpłatnej wyceny](/wycen/)** — odpowiadamy w 24 godziny.
